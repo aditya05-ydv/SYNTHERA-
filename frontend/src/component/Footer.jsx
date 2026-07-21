@@ -15,7 +15,7 @@ function Footer() {
           </h2>
 
           <a
-            href="mailto:dakshprosthetic@gmail.com"
+            href="contact@syntherarobotics.in"
             className="inline-flex items-center gap-2 rounded-full bg-bone px-7 py-3.5 text-sm font-body text-obsidian hover:bg-signal hover:text-bone transition-colors shrink-0"
           >
             Get in touch
@@ -24,15 +24,19 @@ function Footer() {
 
        <div className="flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-0 mb-16 border-y border-white/10 py-6">
   <div className="sm:pr-8 sm:border-r border-white/10">
-    <p className="font-display text-2xl text-bone leading-none mb-1">IIT Ropar</p>
+    <p className="font-display text-2xl text-bone leading-none mb-1">IIT Roorkee</p>
     <p className="text-[11px] font-mono text-steel uppercase tracking-[0.15em]">Incubation</p>
   </div>
   <div className="sm:px-8 sm:border-r border-white/10">
     <p className="font-display text-2xl text-bone leading-none mb-1">BECon 2026</p>
     <p className="text-[11px] font-mono text-steel uppercase tracking-[0.15em]">IITD Winner</p>
   </div>
-  <div className="sm:pl-8">
+  <div className="sm:pl-8 sm:pr-16 sm:border-r border-white/15">
     <p className="font-display text-2xl text-bone leading-none mb-1">DU Startup</p>
+    <p className="text-[11px] font-mono text-steel uppercase tracking-[0.15em]">Winner</p>
+  </div>
+  <div className="sm:pl-8">
+    <p className="font-display text-2xl text-bone leading-none mb-1">PitchFest 2026</p>
     <p className="text-[11px] font-mono text-steel uppercase tracking-[0.15em]">Winner</p>
   </div>
 </div>
@@ -53,7 +57,7 @@ function Footer() {
 
             <div className="flex flex-col gap-2.5 text-sm">
               <span className="font-mono text-[11px] text-steel/70 uppercase tracking-[0.2em] mb-1">Connect</span>
-              <a href="mailto:dakshprosthetic@gmail.com" className="text-steel hover:text-bone transition-colors">Email</a>
+              <a href="contact@syntherarobotics.in" className="text-steel hover:text-bone transition-colors">Email</a>
               <a href="tel:+917011181585" className="text-steel hover:text-bone transition-colors">Phone</a>
               <a href="https://www.linkedin.com/company/synthera-robotics/" target="_blank" rel="noopener noreferrer" className="text-steel hover:text-bone transition-colors">LinkedIn</a>
               <a href="https://www.instagram.com/syanthera_robotics/" target="_blank" rel="noopener noreferrer" className="text-steel hover:text-bone transition-colors">Instagram</a>

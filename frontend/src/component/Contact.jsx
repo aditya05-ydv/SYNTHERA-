@@ -13,8 +13,8 @@ function Contact() {
         <div className="grid sm:grid-cols-2 gap-6 mb-10">
           <div>
             <p className="font-mono text-xs text-steel uppercase tracking-[0.2em] mb-2">Email</p>
-            <a href="mailto:dakshprosthetic@gmail.com" className="text-bone text-lg hover:text-signal transition-colors">
-              dakshprosthetic@gmail.com
+            <a href="mailto:contact@syntherarobotics.in" className="text-bone text-lg hover:text-signal transition-colors">
+              contact@syntherarobotics.in
             </a>
           </div>
           <div>

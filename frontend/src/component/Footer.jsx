@@ -15,7 +15,7 @@ function Footer() {
           </h2>
 
           <a
-            href="contact@syntherarobotics.in"
+             href="mailto:contact@syntherarobotics.in"
             className="inline-flex items-center gap-2 rounded-full bg-bone px-7 py-3.5 text-sm font-body text-obsidian hover:bg-signal hover:text-bone transition-colors shrink-0"
           >
             Get in touch
@@ -57,7 +57,7 @@ function Footer() {
 
             <div className="flex flex-col gap-2.5 text-sm">
               <span className="font-mono text-[11px] text-steel/70 uppercase tracking-[0.2em] mb-1">Connect</span>
-              <a href="contact@syntherarobotics.in" className="text-steel hover:text-bone transition-colors">Email</a>
+              <a href="mailto:contact@syntherarobotics.in" className="text-steel hover:text-bone transition-colors">Email</a>
               <a href="tel:+917011181585" className="text-steel hover:text-bone transition-colors">Phone</a>
               <a href="https://www.linkedin.com/company/synthera-robotics/" target="_blank" rel="noopener noreferrer" className="text-steel hover:text-bone transition-colors">LinkedIn</a>
               <a href="https://www.instagram.com/syanthera_robotics/" target="_blank" rel="noopener noreferrer" className="text-steel hover:text-bone transition-colors">Instagram</a>

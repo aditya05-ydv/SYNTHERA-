@@ -4,13 +4,19 @@ import pic_2 from "../assets/pic_2.jpeg";
 import pic_3 from "../assets/pic_3.jpeg";
 import pic_4 from "../assets/pic_4.mp4";
 import pic_5 from "../assets/pic_5.mp4";
+import pic_6 from "../assets/pic_6.jpeg";
+import vid_3 from "../assets/vid_3.mp4";
+import vid_4 from "../assets/vid_4.mp4";
 
 const media = [
   { type: "image", src: pic_1 },
   { type: "image", src: pic_2 },
   { type: "image", src: pic_3 },
+  { type: "image", src: pic_6 },
   { type: "video", src: pic_4 },
   { type: "video", src: pic_5 },
+  { type: "video", src: vid_3 },
+  { type: "video", src: vid_4 },
 ];
 
 function About() {
